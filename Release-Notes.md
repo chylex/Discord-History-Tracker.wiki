@@ -15,7 +15,7 @@
 
 ### BETA v.3 (July 1, 2017)
 * **Tracker**
-  * Major reliability rewrite to allow tracking messages without reloading the website
+  * Major reliability rewrite to allow tracking messages without reloading the website, and fix tracking after a recent Discord update
   * Fixed channel detection and switching after a recent Discord update
   * Fixed downloads not working when the archive gets large in some browsers
   * Added a button to close DHT
@@ -31,7 +31,7 @@
 
 ### BETA v.1a (November 16, 2016)
 * **Viewer**
-  * Fixed formatting rendering issues (escaped characters, no-embed urls)
+  * Fixed formatting issues (escaped characters, no-embed urls)
 
 ### BETA v.1 (November 3, 2016)
-* TODO
+* Initial release
