@@ -14,4 +14,24 @@
   * Redesigned button design
 
 ### BETA v.3 (July 1, 2017)
-* TODO document older versions
+* **Tracker**
+  * Major reliability rewrite to allow tracking messages without reloading the website
+  * Fixed channel detection and switching after a recent Discord update
+  * Fixed downloads not working when the archive gets large in some browsers
+  * Added a button to close DHT
+
+### BETA v.2 (May 31, 2017)
+* **Tracker**
+  * Fixed autoscroll having issues on fast computers
+  * Settings are now only shown on the first run, and are saved in cookies
+  * Added version and release date to Settings dialog
+* **Viewer**
+  * Fixed a crash when a channel has no messages
+  * Added version and release date to Settings dialog
+
+### BETA v.1a (November 16, 2016)
+* **Viewer**
+  * Fixed formatting rendering issues (escaped characters, no-embed urls)
+
+### BETA v.1 (November 3, 2016)
+* TODO
