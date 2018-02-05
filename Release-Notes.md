@@ -1,3 +1,13 @@
+### BETA v.6 (February 5, 2018)
+* **Tracker**
+  * Fixed `Switch to Next Channel` option skipping channels that take too long to load
+  * Fixed broken selecting multiple files in the `Upload & Combine` dialog
+  * Fixed mismatched users when combining multiple different files
+  * Added an error message if the selected channel isn't visible in the channel list
+  * Added support for basic rich embeds and webhooks
+* **Viewer**
+  * Added support for basic rich embeds and webhooks
+
 ### BETA v.5 (October 27, 2017)
 * **Tracker**
   * Fixed autoscroll randomly getting stuck
