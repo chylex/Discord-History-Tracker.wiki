@@ -1,3 +1,7 @@
+### BETA v.6a (February 8, 2018)
+* **Tracker**
+  * Fixed a crash when saving an embed that has a title but no description
+
 ### BETA v.6 (February 5, 2018)
 * **Tracker**
   * Fixed `Switch to Next Channel` option skipping channels that take too long to load
