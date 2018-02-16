@@ -35,7 +35,7 @@
 * **Tracker**
   * Major reliability rewrite to allow tracking messages without reloading the website, and fix tracking after a recent Discord update
   * Fixed channel detection and switching after a recent Discord update
-  * Fixed downloads not working when the archive gets large in some browsers
+  * Fixed downloads not working when the archive gets large in some browsers (PR [#8](https://github.com/chylex/Discord-History-Tracker/pull/8) by [jahands](https://github.com/jahands))
   * Added a button to close DHT
 
 ### BETA v.2 (May 31, 2017)
