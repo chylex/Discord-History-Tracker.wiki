@@ -1,3 +1,7 @@
+### BETA v.7 (February 16, 2018)
+* **Viewer**
+  * Added an option to filter messages by user (PR [#27](https://github.com/chylex/Discord-History-Tracker/pull/27) by [Lynxy](https://github.com/Lynxy)), contents, images, downloads, and their edited status
+
 ### BETA v.6a (February 8, 2018)
 * **Tracker**
   * Fixed a crash when saving an embed that has a title but no description
