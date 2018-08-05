@@ -1,3 +1,10 @@
+### BETA v.8 (August 5, 2018)
+* **Tracker**
+  * Fixed issues with a recent Discord update
+  * Improved reliability when capturing the first few messages (however, there are still issues in some cases)
+* **Viewer**
+  * Fixed `undefined` printed in front of messages that start with italics
+
 ### BETA v.7 (February 16, 2018)
 * **Viewer**
   * Added an option to filter messages by user (PR [#27](https://github.com/chylex/Discord-History-Tracker/pull/27) by [Lynxy](https://github.com/Lynxy)), contents, images, downloads, and their edited status
