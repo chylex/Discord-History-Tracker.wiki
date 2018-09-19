@@ -2,7 +2,7 @@
 * **Tracker**
   * Fixed broken DM tracking caused by a recent Discord update
   * Fixed server groups breaking the `Switch to Next Channel` option
-  * `Switch to Next Channel` now scrolls the channel to top, in order to load channels under it
+  * `Switch to Next Channel` now scrolls the channel to top, in order to load channels below
 * **Viewer**
   * The current page indicator can now be clicked to jump to an exact page
   * Minor visual tweaks in the menu
