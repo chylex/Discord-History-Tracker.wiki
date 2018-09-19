@@ -1,3 +1,12 @@
+### BETA v.9 (September 19, 2018)
+* **Tracker**
+  * Fixed broken DM tracking caused by a recent Discord update
+  * Fixed server groups breaking the `Switch to Next Channel` option
+  * `Switch to Next Channel` now scrolls the channel to top, in order to load channels under it
+* **Viewer**
+  * The current page indicator can now be clicked to jump to an exact page
+  * Minor visual tweaks in the menu
+
 ### BETA v.8 (August 5, 2018)
 * **Tracker**
   * Fixed issues with a recent Discord update
