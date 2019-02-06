@@ -1,3 +1,8 @@
+### BETA v.10 (February 2, 2019)
+* **Tracker**
+  * Fixed broken tracking caused by a recent Discord update
+  * The tracker is now available as a userscript
+
 ### BETA v.9 (September 19, 2018)
 * **Tracker**
   * Fixed broken DM tracking caused by a recent Discord update
