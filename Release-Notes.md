@@ -1,3 +1,7 @@
+### BETA v.11 (February 14, 2019)
+* **Tracker**
+  * Fixed tracking not working for DMs where the user's profile is showing Rich Presence (PR [#58](https://github.com/chylex/Discord-History-Tracker/pull/58) by [OnceDot](https://github.com/OnceDot))
+
 ### BETA v.10 (February 2, 2019)
 * **Tracker**
   * Fixed broken tracking caused by a recent Discord update
