@@ -1,3 +1,8 @@
+### BETA v.13 (April 26, 2019)
+* **Tracker**
+  * Fixed broken channel detection after a Discord UI update
+  * Fixed broken DHT button after a Discord UI update
+
 ### BETA v.12 (March 13, 2019)
 * **Tracker**
   * Fixed tracking not working in group chats
