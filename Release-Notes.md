@@ -1,3 +1,16 @@
+### BETA v.14 (September 6, 2019)
+* **Tracker**
+  * Edited messages now save the time of edit
+  * Fixed miscategorizing DMs as groups
+  * Fixed duplicate messages caused by tracking messages before they were sent
+  * Fixed overlaying the bottom of the page instead of pushing it up
+  * Fixed broken `Download` button in Microsoft Edge
+  * `Switch to Next Channel` now recognizes locked and NSFW channels
+* **Viewer**
+  * Added support for custom emoji (animated ones can be disabled in the Settings)
+  * Added experimental feature to generate viewer pages with embedded archives (see [discussion](https://github.com/chylex/Discord-History-Tracker/issues/20#issuecomment-528690867))
+  * Channels are now grouped by type and server, and then sorted by name
+
 ### BETA v.13 (April 26, 2019)
 * **Tracker**
   * Fixed broken channel detection after a Discord UI update
