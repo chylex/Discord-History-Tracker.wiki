@@ -1,3 +1,7 @@
+### BETA v.15 (September 11, 2019)
+* **Tracker**
+  * Fixed channel detection broken by a recent Discord update
+
 ### BETA v.14 (September 6, 2019)
 * **Tracker**
   * Edited messages now save the time of edit
