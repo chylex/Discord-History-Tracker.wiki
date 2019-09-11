@@ -1,0 +1,9 @@
+If you need to use an older version of DHT, for example when you haven't received a Discord update yet, use one of the links below.
+
+The **userscript** version will install into your userscript manager when you click the link, however **it will not update automatically**.
+
+The **manual** version shows the tracker code, which you can copy/paste into the browser or app console, as described on the [official website](https://dht.chylex.com).
+
+To use the **viewer**, you must right-click the link below and use **Save link as...** to download it, otherwise it will not work. Using old viewers is not recommended, as the most recent viewer should be able to open archives made in any of the old trackers.
+
+* **BETA v.14** - [Userscript](https://github.com/chylex/Discord-History-Tracker/raw/505015d58590b4002d64fa155977f8999fb304fb/bld/track.user.js) | [Manual](https://github.com/chylex/Discord-History-Tracker/raw/505015d58590b4002d64fa155977f8999fb304fb/bld/track.js) | [Viewer](https://raw.githubusercontent.com/chylex/Discord-History-Tracker/505015d58590b4002d64fa155977f8999fb304fb/bld/viewer.html)
