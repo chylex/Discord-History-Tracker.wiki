@@ -1,3 +1,11 @@
+### BETA v.16 (September 19, 2019)
+* **Tracker**
+  * Fixed archive combining often causing messages of a specific user to be re-assigned to the wrong user
+  * Fixed some embeds showing `[object Object]` in their description
+  * Reduced archive size when message contents or embed titles are empty
+* **Viewer**
+  * Settings now persist (browser support may vary)
+
 ### BETA v.15 (September 11, 2019)
 * **Tracker**
   * Fixed channel detection broken by a recent Discord update
