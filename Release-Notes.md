@@ -1,3 +1,7 @@
+### BETA v.16a (September 20, 2019)
+* **Viewer**
+  * Fixed broken filters for message content and edited status
+
 ### BETA v.16 (September 19, 2019)
 * **Tracker**
   * Fixed archive combining often causing messages of a specific user to be re-assigned to the wrong user
