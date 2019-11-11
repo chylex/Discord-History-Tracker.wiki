@@ -1,3 +1,7 @@
+### BETA v.17 (November 11, 2019)
+* **Tracker**
+  * Fixed not finding messages after a recent Discord update
+
 ### BETA v.16a (September 20, 2019)
 * **Viewer**
   * Fixed broken filters for message content and edited status
