@@ -1,3 +1,11 @@
+### BETA v.19 (April 1, 2020)
+* **Tracker**
+  * Fixed not finding channels/messages after a recent Discord update
+
+### BETA v.18 (February 6, 2020)
+* **Tracker**
+  * Fixed not finding messages and broken autoscroll after a recent Discord update
+
 ### BETA v.17 (November 11, 2019)
 * **Tracker**
   * Fixed not finding messages after a recent Discord update
