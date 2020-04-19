@@ -1,3 +1,11 @@
+### v.21 (April 19, 2020)
+* **Tracker**
+  * Server status messages are now skipped instead of showing up as empty messages
+* **Viewer**
+  * Added `Jump to message` button when viewing filtered messages
+  * Added a button to save filtered messages as a new archive file
+  * Improved contrast of info text next to usernames
+
 ### BETA v.20 (April 18, 2020)
 * **Tracker**
   * Fixed autoscroll after a recent Discord update
