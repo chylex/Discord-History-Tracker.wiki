@@ -1,3 +1,12 @@
+### v.23 (May 19, 2020)
+* **Tracker**
+  * Fixed not detecting messages after a recent Discord update
+  * Fixed categorizing group DMs without changed icon getting categorized as non-group DMs
+
+### v.22 (May 6, 2020)
+* **Tracker**
+  * Updated Discord URL
+
 ### v.21 (April 19, 2020)
 * **Tracker**
   * Server status messages are now skipped instead of showing up as empty messages
