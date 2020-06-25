@@ -1,4 +1,4 @@
-### v.24 (July 25, 2020)
+### v.24 (June 25, 2020)
 * **Tracker**
   * Added tracking of user avatars and channel information --- topic, nsfw status, position in channel list (PR [#102](https://github.com/chylex/Discord-History-Tracker/pull/102) by [denetii](https://github.com/denetii))
   * Added tracking of user tags/discriminators (PR [#55](https://github.com/chylex/Discord-History-Tracker/pull/55) by [excinera](https://github.com/excinera))
