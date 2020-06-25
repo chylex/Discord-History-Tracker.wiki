@@ -1,3 +1,16 @@
+### v.24 (July 25, 2020)
+* **Tracker**
+  * Added tracking of user avatars and channel information --- topic, nsfw status, position in channel list (PR [#102](https://github.com/chylex/Discord-History-Tracker/pull/102) by [denetii](https://github.com/denetii))
+  * Added tracking of user tags/discriminators (PR [#55](https://github.com/chylex/Discord-History-Tracker/pull/55) by [excinera](https://github.com/excinera))
+  * Fixed misclassifying DMs with default avatars as group DMs
+  * Fixed not detecting old Discord URL
+* **Viewer**
+  * All newly tracked information is displayed in the viewer
+    * User avatars appear next to every message (can be turned off in Options)
+    * User tags appear after hovering the username
+    * Channel topics appear after hovering the channel name
+    * Channels are now sorted by their real position in the server's channel list
+
 ### v.23 (May 19, 2020)
 * **Tracker**
   * Fixed not detecting messages after a recent Discord update
