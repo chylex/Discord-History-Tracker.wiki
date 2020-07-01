@@ -1,3 +1,7 @@
+### v.25 (July 1, 2020)
+* **Tracker**
+  * Fixed channel detection after a recent Discord update
+
 ### v.24 (June 25, 2020)
 * **Tracker**
   * Added tracking of user avatars and channel information --- topic, nsfw status, position in channel list (PR [#102](https://github.com/chylex/Discord-History-Tracker/pull/102) by [denetii](https://github.com/denetii))
