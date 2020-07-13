@@ -1,3 +1,7 @@
+### v.26 (July 13, 2020)
+* **Tracker**
+  * Fixed channel detection and automatic channel switching after a recent Discord update
+
 ### v.25 (July 1, 2020)
 * **Tracker**
   * Fixed channel detection after a recent Discord update
