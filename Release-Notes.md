@@ -1,3 +1,8 @@
+### v.27 (August 24, 2020)
+* **Tracker**
+  * Fixed message detection and autoscrolling after a recent Discord update
+  * Note that autoscrolling may stall for a few seconds every so often (for currently unknown reasons)
+
 ### v.26 (July 13, 2020)
 * **Tracker**
   * Fixed channel detection and automatic channel switching after a recent Discord update
