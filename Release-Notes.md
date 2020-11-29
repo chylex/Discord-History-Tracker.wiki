@@ -1,3 +1,8 @@
+### v.28 (November 29, 2020)
+* **Tracker**
+  * Fixed not saving replies
+  * Fixed incompatibility with a recent Discord change (which was just reverted, but should work if Discord un-reverts the change)
+
 ### v.27 (August 24, 2020)
 * **Tracker**
   * Fixed message detection and autoscrolling after a recent Discord update
