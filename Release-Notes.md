@@ -1,3 +1,7 @@
+### v.29 (December 20, 2020)
+* **Tracker**
+  * Fixed channel detection after a recent Discord update
+
 ### v.28 (November 29, 2020)
 * **Tracker**
   * Fixed not saving replies
