@@ -1,3 +1,7 @@
+### v.30 (March 28, 2021)
+* **Tracker & Viewer**
+  * Added support for saving, viewing, and jumping to replied messages (PR [#133](https://github.com/chylex/Discord-History-Tracker/pull/133) by [Chupalika](https://github.com/Chupalika))
+
 ### v.29 (December 20, 2020)
 * **Tracker**
   * Fixed channel detection after a recent Discord update
