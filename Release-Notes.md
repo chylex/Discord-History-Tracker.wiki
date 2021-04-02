@@ -1,3 +1,10 @@
+### v.31 (April 4, 2021)
+* **Tracker & Viewer**
+  * Added support for saving and viewing reactions (PR [#135](https://github.com/chylex/Discord-History-Tracker/pull/135) by [Chupalika](https://github.com/Chupalika))
+* **Viewer**
+  * Fixed disabling avatars not working for replies
+  * Fixed formatting issues in replies
+
 ### v.30 (March 28, 2021)
 * **Tracker & Viewer**
   * Added support for saving, viewing, and jumping to replied messages (PR [#133](https://github.com/chylex/Discord-History-Tracker/pull/133) by [Chupalika](https://github.com/Chupalika))
