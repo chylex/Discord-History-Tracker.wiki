@@ -1,3 +1,7 @@
+### v.31 (June 19, 2021)
+* **Desktop App**
+  * Created a desktop app based on a customized version of the tracker and viewer (v.31)
+
 ### v.31 (April 4, 2021)
 * **Tracker & Viewer**
   * Added support for saving and viewing reactions (PR [#135](https://github.com/chylex/Discord-History-Tracker/pull/135) by [Chupalika](https://github.com/Chupalika))
