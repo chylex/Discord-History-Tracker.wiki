@@ -1,6 +1,11 @@
+### v.32 (August 17, 2021)
+* **Desktop App**
+  * https://github.com/chylex/Discord-History-Tracker/releases/tag/v32
+
 ### v.31 (June 19, 2021)
 * **Desktop App**
   * Created a desktop app based on a customized version of the tracker and viewer (v.31)
+  * https://github.com/chylex/Discord-History-Tracker/releases/tag/v31
 
 ### v.31 (April 4, 2021)
 * **Tracker & Viewer**
