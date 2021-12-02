@@ -1,5 +1,6 @@
 ### Desktop App
-* For release notes about the desktop app, see the [Releases](https://github.com/chylex/Discord-History-Tracker/releases) page.
+
+For release notes about the desktop app, see the [Releases](https://github.com/chylex/Discord-History-Tracker/releases) page.
 
 ### v.31 (April 4, 2021)
 * **Tracker & Viewer**
