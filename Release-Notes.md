@@ -2,6 +2,12 @@
 
 For release notes about the desktop app, see the [Releases](https://github.com/chylex/Discord-History-Tracker/releases) page.
 
+### v.31a (February 12, 2022)
+* **Tracker**
+  * Fixed occasional skipping of messages when autoscrolling while the browser is not focused
+  * Fixed broken channel detection after a Discord update
+  * Fix skipping to next channel not working after a Discord update
+
 ### v.31 (April 4, 2021)
 * **Tracker & Viewer**
   * Added support for saving and viewing reactions (PR [#135](https://github.com/chylex/Discord-History-Tracker/pull/135) by [Chupalika](https://github.com/Chupalika))
