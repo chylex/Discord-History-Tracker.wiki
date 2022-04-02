@@ -1,12 +1,15 @@
-### Desktop App
-
 For release notes about the desktop app, see the [Releases](https://github.com/chylex/Discord-History-Tracker/releases) page.
+
+### v.31b (April 2, 2022)
+* **Tracker**
+  * Fixed broken server name detection after a Discord update
+  * Fixed switching to next channel not working in DMs after a Discord update
 
 ### v.31a (February 12, 2022)
 * **Tracker**
   * Fixed occasional skipping of messages when autoscrolling while the browser is not focused
   * Fixed broken channel detection after a Discord update
-  * Fix skipping to next channel not working after a Discord update
+  * Fixed switching to next channel not working after a Discord update
 
 ### v.31 (April 4, 2021)
 * **Tracker & Viewer**
