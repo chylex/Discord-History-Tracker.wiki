@@ -1,5 +1,9 @@
 For release notes about the desktop app, see the [Releases](https://github.com/chylex/Discord-History-Tracker/releases) page.
 
+### v.31c (May 19, 2022)
+* **Tracker**
+  * Fixed Discord covering parts of DHT after a Discord update
+
 ### v.31b (April 2, 2022)
 * **Tracker**
   * Fixed broken server name detection after a Discord update
