@@ -1,5 +1,8 @@
 For release notes about the desktop app, see the [Releases](https://github.com/chylex/Discord-History-Tracker/releases) page.
 
+### Newer
+* See [commit history](https://github.com/chylex/Discord-History-Tracker/commits/master-browser-only)
+
 ### v.31c (May 19, 2022)
 * **Tracker**
   * Fixed Discord covering parts of DHT after a Discord update
